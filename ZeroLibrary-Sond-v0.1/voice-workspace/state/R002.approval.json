@@ -1,0 +1,11 @@
+{
+  "request": "R002",
+  "plan": "experiments/2026-12-23/R002.json",
+  "plan_sha256": "d10e96be597f5ca710a0da8c19d2fa13f630867920175798a7b35fd22839e233",
+  "approved_by": "项目主创（当前用户）",
+  "date": "2026-12-23",
+  "evidence": "本会话用户明确答复「批准 R002」",
+  "scope": "one A01 batch only",
+  "approved": true,
+  "recorded_at": "2026-12-23T01:13:19.353765+08:00"
+}

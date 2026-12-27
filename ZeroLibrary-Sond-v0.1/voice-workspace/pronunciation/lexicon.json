@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "version": "draft-0.1",
+  "entries": [
+    {
+      "term": "TDDFT",
+      "reading": "T D D F T",
+      "language": "mixed",
+      "scope": "physics",
+      "status": "proposed",
+      "source": "project example; confirm intended acronym reading"
+    },
+    {
+      "term": "300 K",
+      "reading": "三百开尔文",
+      "language": "zh",
+      "scope": "physics",
+      "status": "proposed",
+      "source": "project example; confirm context"
+    },
+    {
+      "term": "0.5 eV",
+      "reading": "零点五电子伏特",
+      "language": "zh",
+      "scope": "physics",
+      "status": "proposed",
+      "source": "project example; confirm context"
+    }
+  ]
+}

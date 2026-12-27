@@ -1,0 +1,106 @@
+{
+  "request": "R006",
+  "status": "pending",
+  "scope": "one new sandbox batch; no retry of R002-01",
+  "parent_plan_sha256": "d10e96be597f5ca710a0da8c19d2fa13f630867920175798a7b35fd22839e233",
+  "parent_evidence_sha256": "ace3139d7d05e8be9cdf8cd8ff2243decb07eb606878af8305d606708af16a28",
+  "model": "OpenMOSS-Team/MOSS-VoiceGenerator",
+  "model_revision": "702ec467e43d4eb8c1ab48acc1de2f4c6455305c",
+  "codec": "OpenMOSS-Team/MOSS-Audio-Tokenizer",
+  "codec_revision": "3cd226ba2947efa357ef453bcad111b6eafba782",
+  "files_sha256": "0b68039581f5901286ba018ad844b4065f65334d04ecb7d43d661badcc69cb38",
+  "weight_bytes": 11326740600,
+  "params": {
+    "dtype": "float32",
+    "batch_size": 1,
+    "max_new_tokens": 256,
+    "text_temperature": 1.5,
+    "text_top_p": 1.0,
+    "text_top_k": 50,
+    "audio_temperature": 1.5,
+    "audio_top_p": 0.6,
+    "audio_top_k": 50,
+    "audio_repetition_penalty": 1.1,
+    "reference": null
+  },
+  "cpu_only": true,
+  "gpu_hours": 0,
+  "paid_budget": 0,
+  "upload": false,
+  "training": false,
+  "extra_download_cap_bytes": 0,
+  "storage_cap_bytes": 67108864,
+  "total_wall_limit_seconds": 540,
+  "limits": {
+    "start_free_gib": 44,
+    "stop_free_gib": 24,
+    "rss_stop_gib": 20,
+    "high_gib": 19,
+    "max_gib": 22,
+    "cpu_percent": 400,
+    "sample_seconds": 0.25
+  },
+  "stop_on_error": true,
+  "max_attempts_per_request": 1,
+  "requests": [
+    {
+      "speaker": "shiori",
+      "card_sha256": "74faf94c90b73dcf5ed4681c9349106e3ef4727cb5bf523c719000bdca63f5bc",
+      "instruction_id": "S-A",
+      "instruction_sha256": "779bbd1625885f89f06fe5ef302845e6eeb569edf4b2d04947441295df741653",
+      "text_id": "A01",
+      "text_sha256": "c1a69c0cf553df5a8e4652d02c26720188b5444258abc193d593539318912b0c",
+      "seed": 941,
+      "status": "planned"
+    },
+    {
+      "speaker": "shiori",
+      "card_sha256": "74faf94c90b73dcf5ed4681c9349106e3ef4727cb5bf523c719000bdca63f5bc",
+      "instruction_id": "S-A",
+      "instruction_sha256": "779bbd1625885f89f06fe5ef302845e6eeb569edf4b2d04947441295df741653",
+      "text_id": "A01",
+      "text_sha256": "c1a69c0cf553df5a8e4652d02c26720188b5444258abc193d593539318912b0c",
+      "seed": 2027,
+      "status": "planned"
+    },
+    {
+      "speaker": "akari",
+      "card_sha256": "b04505278d1811ded3101624d9cdeeb57402480c9a9a0a8e9074ce276cd018c4",
+      "instruction_id": "A-A",
+      "instruction_sha256": "1c926b6a6e2c01932a7eb4aa4599f6b16074d69b95246b9419fb40d25e719e6f",
+      "text_id": "A01",
+      "text_sha256": "c1a69c0cf553df5a8e4652d02c26720188b5444258abc193d593539318912b0c",
+      "seed": 317,
+      "status": "planned"
+    },
+    {
+      "speaker": "akari",
+      "card_sha256": "b04505278d1811ded3101624d9cdeeb57402480c9a9a0a8e9074ce276cd018c4",
+      "instruction_id": "A-A",
+      "instruction_sha256": "1c926b6a6e2c01932a7eb4aa4599f6b16074d69b95246b9419fb40d25e719e6f",
+      "text_id": "A01",
+      "text_sha256": "c1a69c0cf553df5a8e4652d02c26720188b5444258abc193d593539318912b0c",
+      "seed": 941,
+      "status": "planned"
+    },
+    {
+      "speaker": "akari",
+      "card_sha256": "b04505278d1811ded3101624d9cdeeb57402480c9a9a0a8e9074ce276cd018c4",
+      "instruction_id": "A-A",
+      "instruction_sha256": "1c926b6a6e2c01932a7eb4aa4599f6b16074d69b95246b9419fb40d25e719e6f",
+      "text_id": "A01",
+      "text_sha256": "c1a69c0cf553df5a8e4652d02c26720188b5444258abc193d593539318912b0c",
+      "seed": 2027,
+      "status": "planned"
+    }
+  ],
+  "quality_policy": {
+    "valid_waveform_with_quiet_interval_at_least_2s": "retain as rejected evidence, skip ranking, continue to next distinct request",
+    "quiet_interval": "consecutive 20 ms blocks at or below -50 dBFS RMS",
+    "transcript_difference": "quarantine for listening; no automatic approval",
+    "stop_batch": "resource or permission issue, load/runtime/decode error, malformed, silent, nonfinite, clipped or out-of-range signal"
+  },
+  "canonical": false,
+  "publishable": false,
+  "reference_use": false
+}

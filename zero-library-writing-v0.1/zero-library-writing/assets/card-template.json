@@ -1,0 +1,23 @@
+{
+  "card_id": "G-0000",
+  "layer": "G",
+  "source_id": "",
+  "source_locator": "",
+  "rights_status": "unverified",
+  "permitted_uses": [],
+  "review_status": "candidate",
+  "reviewer": "",
+  "review_date": "",
+  "split": "development",
+  "context_before": "",
+  "scene": "",
+  "shared_task": "",
+  "tags": [],
+  "turns": [{"speaker": "A", "text": "", "start_ms": null, "end_ms": null, "events": []}],
+  "context_after": "",
+  "mechanism": "",
+  "transfer_limits": "",
+  "negative_example": false,
+  "revision_reason": "",
+  "notes": "未审核占位，不得当作正式卡片。"
+}

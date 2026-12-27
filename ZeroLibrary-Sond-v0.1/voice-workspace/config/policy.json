@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.1",
+  "status": "proposed_safe_defaults",
+  "allow_paid_services": false,
+  "allow_external_project_data_upload": false,
+  "max_public_download_bytes_total_before_approval": 2147483648,
+  "max_smoke_seconds_per_run": 600,
+  "max_concurrent_gpu_jobs": 1,
+  "max_retries_per_turn": 2,
+  "default_candidate_count_draft": 1,
+  "default_candidate_count_research": 3,
+  "full_parameter_training_requires_approval": true,
+  "canonical_requires_human_approval": true,
+  "release_requires_human_approval": true,
+  "proposed_output_sample_rate_hz": 48000,
+  "proposed_output_channels": 1,
+  "notes": "Enforce in runner; this file is not a sandbox. All resource approvals and limits are also subject to actual Codex permissions."
+}

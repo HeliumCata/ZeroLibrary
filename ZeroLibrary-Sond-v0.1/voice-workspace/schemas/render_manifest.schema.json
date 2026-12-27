@@ -1,0 +1,364 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Zero Library render manifest draft v0.1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "artifact_kind": {
+      "enum": [
+        "fixture",
+        "real"
+      ]
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "approved"
+      ]
+    },
+    "episode_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "script_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "script_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "render_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approval_ref": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "sample_rate_hz": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "channels": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "lexicon_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "total_samples": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "turns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "turn_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "speaker": {
+            "enum": [
+              "shiori",
+              "akari"
+            ]
+          },
+          "display_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "spoken_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start_sample": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_sample": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "duration_samples": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "pause_after_samples": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "audio_path": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^(?!/)(?!.*\\\\)(?!.*(?:^|/)\\.\\.(?:/|$))(?![A-Za-z]:).+$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "audio_sha256": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reference_revision": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "model_revision": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "run_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "qc_status": {
+            "enum": [
+              "fixture",
+              "pending",
+              "rejected",
+              "approved"
+            ]
+          },
+          "alignment_level": {
+            "enum": [
+              "turn",
+              "word",
+              "phoneme"
+            ]
+          },
+          "alignment_path": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^(?!/)(?!.*\\\\)(?!.*(?:^|/)\\.\\.(?:/|$))(?![A-Za-z]:).+$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "event_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "kind": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sample": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "status": {
+                  "enum": [
+                    "resolved",
+                    "unresolved"
+                  ]
+                }
+              },
+              "required": [
+                "event_id",
+                "kind",
+                "sample",
+                "status"
+              ],
+              "additionalProperties": false,
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "resolved"
+                      }
+                    }
+                  },
+                  "then": {
+                    "properties": {
+                      "sample": {
+                        "type": "integer",
+                        "minimum": 0
+                      }
+                    }
+                  },
+                  "else": {
+                    "properties": {
+                      "sample": {
+                        "type": "null"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "controls": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "control": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "status": {
+                  "enum": [
+                    "exact",
+                    "approximated",
+                    "unsupported"
+                  ]
+                },
+                "detail": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "control",
+                "status",
+                "detail"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "turn_id",
+          "speaker",
+          "display_text",
+          "spoken_text",
+          "start_sample",
+          "end_sample",
+          "duration_samples",
+          "pause_after_samples",
+          "audio_path",
+          "audio_sha256",
+          "reference_revision",
+          "model_revision",
+          "run_id",
+          "qc_status",
+          "alignment_level",
+          "alignment_path",
+          "events",
+          "controls"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "artifact_kind",
+    "status",
+    "episode_id",
+    "script_revision",
+    "script_sha256",
+    "render_revision",
+    "approval_ref",
+    "sample_rate_hz",
+    "channels",
+    "lexicon_revision",
+    "total_samples",
+    "turns"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "approved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "artifact_kind": {
+            "const": "real"
+          },
+          "approval_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "turns": {
+            "items": {
+              "properties": {
+                "audio_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^(?!/)(?!.*\\\\)(?!.*(?:^|/)\\.\\.(?:/|$))(?![A-Za-z]:).+$"
+                },
+                "audio_sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "reference_revision": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "model_revision": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "qc_status": {
+                  "const": "approved"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# Private data, runtime, model weights and generated audio
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+state/local/
+models/**
+!models/README.md
+runs/**
+!runs/README.md
+exports/**
+!exports/README.md
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.gguf
+*.onnx
+*.bin
+*.npz
+*.npy
+*.parquet
+*.log
+.DS_Store
+# Never force-add sensitive or large artifacts without explicit review.
+
+# Isolated CPU tools, local packaging and private working copies
+.venv-*/
+*.data
+*.part
+*.whl

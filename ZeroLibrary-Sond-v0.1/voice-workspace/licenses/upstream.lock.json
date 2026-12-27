@@ -1,0 +1,566 @@
+{
+  "checked": "2026-12-23",
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/LICENSE",
+      "path": "state/local/upstream/MOSS-TTS/LICENSE",
+      "sha256": "e83b87b4c86fc39a3e3278705e02f3599d63b0a9fd006a6ec7aa721d38d4086d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/README.md",
+      "path": "state/local/upstream/MOSS-TTS/README.md",
+      "sha256": "b2877be36dcce717b1a6356da6ffcfee586bdaa4e88b99c847b15a7aab9cf6fd"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/moss_tts_delay/finetuning/sft.py",
+      "path": "state/local/upstream/MOSS-TTS/moss_tts_delay/finetuning/sft.py",
+      "sha256": "075243402572147d7c67cf7a7bd4cb2f3c03f94bf97762c83c98a7cca094f577"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/moss_tts_local/finetuning/sft.py",
+      "path": "state/local/upstream/MOSS-TTS/moss_tts_local/finetuning/sft.py",
+      "sha256": "ea155d418e2a4cf5f711d0d85dfde8e0835d8b8ca746f8fe034ded038d1e82e3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/moss_tts_local_v1.5/finetuning/sft.py",
+      "path": "state/local/upstream/MOSS-TTS/moss_tts_local_v1.5/finetuning/sft.py",
+      "sha256": "2c4a4db4cb004a5c59f3853ef6147a316236ca749b2165987c732e2edb205544"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/moss_tts_realtime/finetuning/sft.py",
+      "path": "state/local/upstream/MOSS-TTS/moss_tts_realtime/finetuning/sft.py",
+      "sha256": "c43f3142539d76d5fc1c58a7e42e40c3ab0ecba88140988696f228b5fda64216"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS/6d24d68d3cb785c9ce8b627e18e1ae83c162c7f0/pyproject.toml",
+      "path": "state/local/upstream/MOSS-TTS/pyproject.toml",
+      "sha256": "b36e4286c218b0b6451ae0f1e8c46fc65218acfbd388e4bcbd9f05fe80e6abea"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/dc75ef90620157bc73cd2950614c79b4eba3ee01/LICENSE",
+      "path": "state/local/upstream/MOSS-TTS-Nano/LICENSE",
+      "sha256": "1dc6904a1959e039b44569c6a726a611f75287051284de1b6cc0dc7712b14d11"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/dc75ef90620157bc73cd2950614c79b4eba3ee01/README.md",
+      "path": "state/local/upstream/MOSS-TTS-Nano/README.md",
+      "sha256": "fae2382d6737a4c827b959a642bb98ee64f1228139f73c95e5671c1108fa83e5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/dc75ef90620157bc73cd2950614c79b4eba3ee01/finetuning/README.md",
+      "path": "state/local/upstream/MOSS-TTS-Nano/finetuning/README.md",
+      "sha256": "ac109317a84060ba445e0f52a7159f7be23ee54ed5aca677c8e27d5f03832585"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/dc75ef90620157bc73cd2950614c79b4eba3ee01/finetuning/sft.py",
+      "path": "state/local/upstream/MOSS-TTS-Nano/finetuning/sft.py",
+      "sha256": "96c261905aacb5b54e70911f2094740db7ab66d80ea4e396d6ddf34967cb6db3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/dc75ef90620157bc73cd2950614c79b4eba3ee01/infer_onnx.py",
+      "path": "state/local/upstream/MOSS-TTS-Nano/infer_onnx.py",
+      "sha256": "7721054ce6a47c46d9926d8397332c05465951568a9d83cb150467a346771e55"
+    },
+    {
+      "url": "https://api.github.com/repos/OpenMOSS/MOSS-TTS-Nano/issues/36",
+      "path": "state/local/upstream/MOSS-TTS-Nano/issue-36.json",
+      "sha256": "8e2d3f51a131f12b714fe35c1a3c0ecdaa1fc89928557dd044c8bd92022cd5ad"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/dc75ef90620157bc73cd2950614c79b4eba3ee01/onnx_tts_runtime.py",
+      "path": "state/local/upstream/MOSS-TTS-Nano/onnx_tts_runtime.py",
+      "sha256": "712d6737949fb18cc08c6d2802ebaf0876afd2636945ac560073bc2fd38264b9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/dc75ef90620157bc73cd2950614c79b4eba3ee01/ort_cpu_runtime.py",
+      "path": "state/local/upstream/MOSS-TTS-Nano/ort_cpu_runtime.py",
+      "sha256": "99477efaff28c12c0c8e16a6b4aab4e880a70851693fa303d932415ba180cbd5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/dc75ef90620157bc73cd2950614c79b4eba3ee01/pyproject.toml",
+      "path": "state/local/upstream/MOSS-TTS-Nano/pyproject.toml",
+      "sha256": "48ec77f611a4101e1d7629762005fa61234994129844601a0082e7c5f4537442"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/dc75ef90620157bc73cd2950614c79b4eba3ee01/requirements.txt",
+      "path": "state/local/upstream/MOSS-TTS-Nano/requirements.txt",
+      "sha256": "b6acfa79d55f2c9bc12203be5ca0b6d53562084e37fdbf5a9fdbc6a031976c98"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer/resolve/3cd226ba2947efa357ef453bcad111b6eafba782/README.md",
+      "path": "state/local/upstream/hf-MOSS-Audio-Tokenizer/README.md",
+      "sha256": "795c97ec27b38994d4bee033dc3f6f0ad56763510deec3e04a5c1de385139223"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer/resolve/3cd226ba2947efa357ef453bcad111b6eafba782/__init__.py",
+      "path": "state/local/upstream/hf-MOSS-Audio-Tokenizer/__init__.py",
+      "sha256": "ed0b4910a5e53b1dfc3234cfcf96e2c6890d339f9134a3dfed8481d01b3768fd"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer/resolve/3cd226ba2947efa357ef453bcad111b6eafba782/config.json",
+      "path": "state/local/upstream/hf-MOSS-Audio-Tokenizer/config.json",
+      "sha256": "0f669e288d39c9c0ffae4e39babe5167b57e89d3132f0785655d1096a8da8e45"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer/resolve/3cd226ba2947efa357ef453bcad111b6eafba782/configuration_moss_audio_tokenizer.py",
+      "path": "state/local/upstream/hf-MOSS-Audio-Tokenizer/configuration_moss_audio_tokenizer.py",
+      "sha256": "349b7ff7e1b3f160f9c80df9a0311672b326b8b73e90459122fb39e6878962bf"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer/resolve/3cd226ba2947efa357ef453bcad111b6eafba782/modeling_moss_audio_tokenizer.py",
+      "path": "state/local/upstream/hf-MOSS-Audio-Tokenizer/modeling_moss_audio_tokenizer.py",
+      "sha256": "65cae7744845f1b8ac65957e918cea508efe331a38e87b882b7530b6c8d7caa5"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano/resolve/6aa02b01e445cc585582cf0ba480bc3ea6c8dd68/README.md",
+      "path": "state/local/upstream/hf-MOSS-Audio-Tokenizer-Nano/README.md",
+      "sha256": "83cae343211c7c482433c9758f16fc9d17046a0cd450d185b473542e87e35ef8"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano/resolve/6aa02b01e445cc585582cf0ba480bc3ea6c8dd68/config.json",
+      "path": "state/local/upstream/hf-MOSS-Audio-Tokenizer-Nano/config.json",
+      "sha256": "b38892f8ba00efc18af2ad9eca999c7603f871548c2e7f99258cb1cefc70ee06"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX/resolve/ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae/README.md",
+      "path": "state/local/upstream/hf-MOSS-Audio-Tokenizer-Nano-ONNX/README.md",
+      "sha256": "3c7b9e9ef1c8c5e5c829a077a1d32c1f7aea1668f2bf17ead318ff04bf1e6fe4"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX/resolve/ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae/codec_browser_onnx_meta.json",
+      "path": "state/local/upstream/hf-MOSS-Audio-Tokenizer-Nano-ONNX/codec_browser_onnx_meta.json",
+      "sha256": "3e291c883bb7d11ff2fe8e964e3e495519760358859f35c951254c7741592731"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-v2/resolve/f6e20e543b33d2c252a7ef71bdf8aa71e5ff9169/LICENSE",
+      "path": "state/local/upstream/hf-MOSS-Audio-Tokenizer-v2/LICENSE",
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-v2/resolve/f6e20e543b33d2c252a7ef71bdf8aa71e5ff9169/README.md",
+      "path": "state/local/upstream/hf-MOSS-Audio-Tokenizer-v2/README.md",
+      "sha256": "f491cd9d124156d854d6a3401dc1f227d5d70373b6584b1a5f8adb908a5f7a70"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-v2/resolve/f6e20e543b33d2c252a7ef71bdf8aa71e5ff9169/config.json",
+      "path": "state/local/upstream/hf-MOSS-Audio-Tokenizer-v2/config.json",
+      "sha256": "aeb9a0e9d88c74bf9fbaa81ee54443d463e09b5f335b3306bb798e282a10e564"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5/resolve/d6c6076c164060c822fbc6ef9fce409cb5f99cc6/README.md",
+      "path": "state/local/upstream/hf-MOSS-TTS-Local-Transformer-v1.5/README.md",
+      "sha256": "c3ad1fc7c576a2a21a50f2036ff412f72cd0df68765bdc7736a834f33bd61659"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5/resolve/d6c6076c164060c822fbc6ef9fce409cb5f99cc6/config.json",
+      "path": "state/local/upstream/hf-MOSS-TTS-Local-Transformer-v1.5/config.json",
+      "sha256": "826f81f163b1b557ad13f83c4f35008f4fee5a6cb6311b4316ff3dbb25149411"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5/resolve/d6c6076c164060c822fbc6ef9fce409cb5f99cc6/modeling_moss_tts.py",
+      "path": "state/local/upstream/hf-MOSS-TTS-Local-Transformer-v1.5/modeling_moss_tts.py",
+      "sha256": "b0a66211943ae580b087f3e71495fea2f455701a4f6c29b6d3562218f7668c5f"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5/resolve/d6c6076c164060c822fbc6ef9fce409cb5f99cc6/processing_moss_tts.py",
+      "path": "state/local/upstream/hf-MOSS-TTS-Local-Transformer-v1.5/processing_moss_tts.py",
+      "sha256": "3fc5616b1ec3408162b7d859a7696725a40525313b20f9b31a06ee55c93bd7ad"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5/resolve/d6c6076c164060c822fbc6ef9fce409cb5f99cc6/processor_config.json",
+      "path": "state/local/upstream/hf-MOSS-TTS-Local-Transformer-v1.5/processor_config.json",
+      "sha256": "db574bfebad009e05193196a63a4eeecd353eeca177ccfff28b9379d595d88b7"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M/resolve/06763950eac213fec40672af7aed85b025716a59/README.md",
+      "path": "state/local/upstream/hf-MOSS-TTS-Nano-100M/README.md",
+      "sha256": "65e20e87dc15826cf61ef4b2cdc293bd5987dc0dbb18cc472f0416a9a76c4020"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M/resolve/06763950eac213fec40672af7aed85b025716a59/config.json",
+      "path": "state/local/upstream/hf-MOSS-TTS-Nano-100M/config.json",
+      "sha256": "ba36b08c80d4ae0805a2bab32b6ac90ec0d1815d01d3854ba42811db1d5bde99"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M/resolve/06763950eac213fec40672af7aed85b025716a59/modeling_moss_tts_nano.py",
+      "path": "state/local/upstream/hf-MOSS-TTS-Nano-100M/modeling_moss_tts_nano.py",
+      "sha256": "b68ffef1173eb39625dc9321f4ca4bfb7644dff54463e08df348e045b8cb5e04"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M/resolve/06763950eac213fec40672af7aed85b025716a59/prompting.py",
+      "path": "state/local/upstream/hf-MOSS-TTS-Nano-100M/prompting.py",
+      "sha256": "24c1675e08071fc4b70fbc8f531c5f073234b029c55f3f6a8590891c2cb5f583"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M-ONNX/resolve/1a901c370ea95b087bb36ed0b6e227c51c9801ef/README.md",
+      "path": "state/local/upstream/hf-MOSS-TTS-Nano-100M-ONNX/README.md",
+      "sha256": "8c0e74cdf4adae7c9140291cd10b6e9591d47bd2594896bff6b125ced0d67cc1"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M-ONNX/resolve/1a901c370ea95b087bb36ed0b6e227c51c9801ef/tts_browser_onnx_meta.json",
+      "path": "state/local/upstream/hf-MOSS-TTS-Nano-100M-ONNX/tts_browser_onnx_meta.json",
+      "sha256": "3edf25232dcd0af3d061c837e9a968a39e2f8592e06777d740503c4f2244f95c"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/resolve/e67c3af90c539c7cd018ea9d11563b93126a5423/README.md",
+      "path": "state/local/upstream/hf-MOSS-TTS-v1.5/README.md",
+      "sha256": "464b5989381a1247a8d153e3e9d0d6f8a3bf531537a7b91307cb775e869ea019"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/resolve/e67c3af90c539c7cd018ea9d11563b93126a5423/config.json",
+      "path": "state/local/upstream/hf-MOSS-TTS-v1.5/config.json",
+      "sha256": "214fc997d98f51ab57925a5939afc6280e76044198b664221622e70d098ed06e"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/resolve/e67c3af90c539c7cd018ea9d11563b93126a5423/modeling_moss_tts.py",
+      "path": "state/local/upstream/hf-MOSS-TTS-v1.5/modeling_moss_tts.py",
+      "sha256": "360ceee27c67831d820ff5324f8687f4408db1a91aef53683934544879aa90ca"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/resolve/e67c3af90c539c7cd018ea9d11563b93126a5423/processing_moss_tts.py",
+      "path": "state/local/upstream/hf-MOSS-TTS-v1.5/processing_moss_tts.py",
+      "sha256": "e591ff156e8fadcae34db5613a2221fab7ec5d814bfc0ec001e8ec4ef2782425"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/resolve/e67c3af90c539c7cd018ea9d11563b93126a5423/processor_config.json",
+      "path": "state/local/upstream/hf-MOSS-TTS-v1.5/processor_config.json",
+      "sha256": "6821d4805f10fb8b5cc743c021215097e03f1a25f7c220dfc4fb0d62b5dc97e0"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v1.0/resolve/0afd55a6da1d3c8207da93ca2769298d5b202ddc/README.md",
+      "path": "state/local/upstream/hf-MOSS-TTSD-v1.0/README.md",
+      "sha256": "0b5324258feb3fcdf2791d801f0a72f071a1715adb7722cebf5136a4eeaa55f0"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v1.0/resolve/0afd55a6da1d3c8207da93ca2769298d5b202ddc/config.json",
+      "path": "state/local/upstream/hf-MOSS-TTSD-v1.0/config.json",
+      "sha256": "6e5eebd8d1e3fbc171c2f25ad6568223f1bc5fe0ed9f8c4e3d110c0da5be8e96"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v1.0/resolve/0afd55a6da1d3c8207da93ca2769298d5b202ddc/modeling_moss_tts.py",
+      "path": "state/local/upstream/hf-MOSS-TTSD-v1.0/modeling_moss_tts.py",
+      "sha256": "02b00b7b715f83b5ff658dc8d78fadab9b507edeaa952efdb23c2b998b6c4a4e"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v1.0/resolve/0afd55a6da1d3c8207da93ca2769298d5b202ddc/processing_moss_tts.py",
+      "path": "state/local/upstream/hf-MOSS-TTSD-v1.0/processing_moss_tts.py",
+      "sha256": "24fb7a5495cb92cfd979d15f81fd2554f26a36b4b9f1d089f0436f95c2da14f3"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v1.0/resolve/0afd55a6da1d3c8207da93ca2769298d5b202ddc/processor_config.json",
+      "path": "state/local/upstream/hf-MOSS-TTSD-v1.0/processor_config.json",
+      "sha256": "6821d4805f10fb8b5cc743c021215097e03f1a25f7c220dfc4fb0d62b5dc97e0"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-VoiceGenerator/resolve/702ec467e43d4eb8c1ab48acc1de2f4c6455305c/README.md",
+      "path": "state/local/upstream/hf-MOSS-VoiceGenerator/README.md",
+      "sha256": "0348a437b14a89e69ebb915597eafa51abb55dd69878fefa2f9dcefc6df1d54b"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-VoiceGenerator/resolve/702ec467e43d4eb8c1ab48acc1de2f4c6455305c/__init__.py",
+      "path": "state/local/upstream/hf-MOSS-VoiceGenerator/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-VoiceGenerator/resolve/702ec467e43d4eb8c1ab48acc1de2f4c6455305c/config.json",
+      "path": "state/local/upstream/hf-MOSS-VoiceGenerator/config.json",
+      "sha256": "5b6ccfbf309a5844c130d09c9b5fa8b9eef55db27f1b7072695483b6f5524685"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-VoiceGenerator/resolve/702ec467e43d4eb8c1ab48acc1de2f4c6455305c/configuration_moss_tts.py",
+      "path": "state/local/upstream/hf-MOSS-VoiceGenerator/configuration_moss_tts.py",
+      "sha256": "257842f2fa90124307408f36d55b74e135ee32b7afacbe30280964f7feb329d1"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-VoiceGenerator/resolve/702ec467e43d4eb8c1ab48acc1de2f4c6455305c/inference_utils.py",
+      "path": "state/local/upstream/hf-MOSS-VoiceGenerator/inference_utils.py",
+      "sha256": "12cdf3260114e44c8cba816782f743779ab621e0ba4047e59a3f3579cfcb0e26"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-VoiceGenerator/resolve/702ec467e43d4eb8c1ab48acc1de2f4c6455305c/modeling_moss_tts.py",
+      "path": "state/local/upstream/hf-MOSS-VoiceGenerator/modeling_moss_tts.py",
+      "sha256": "666d7320f93ce6b1c1f6ed4dba6fd4b9520a082a90fa7a17211efd83247d28a0"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-VoiceGenerator/resolve/702ec467e43d4eb8c1ab48acc1de2f4c6455305c/processing_moss_tts.py",
+      "path": "state/local/upstream/hf-MOSS-VoiceGenerator/processing_moss_tts.py",
+      "sha256": "16dda5233f9f752518d07a6b780d6555945b48547fba0b4e7faf6eb2c4ed0038"
+    },
+    {
+      "url": "https://huggingface.co/OpenMOSS-Team/MOSS-VoiceGenerator/resolve/702ec467e43d4eb8c1ab48acc1de2f4c6455305c/processor_config.json",
+      "path": "state/local/upstream/hf-MOSS-VoiceGenerator/processor_config.json",
+      "sha256": "6821d4805f10fb8b5cc743c021215097e03f1a25f7c220dfc4fb0d62b5dc97e0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/sgl-project/sglang-omni/4a90ee4694125ae88887e0b7a834f08c0046a01c/docs/cookbook/moss_tts_local.md",
+      "path": "state/local/upstream/sglang-omni/docs/cookbook/moss_tts_local.md",
+      "sha256": "33740517e9e90e9153677a4741341e6e3076773aa9cc037e39ed8624f68a8e07"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm-omni/925abfd3437c9ddd07f80ee26f891f091f173a60/recipes/OpenMOSS/MOSS-TTS.md",
+      "path": "state/local/upstream/vllm-omni/recipes/OpenMOSS/MOSS-TTS.md",
+      "sha256": "72aab91b21e1d312ffab44e6145898b173c3531101322ca57a8e9972a647e760"
+    }
+  ],
+  "bundles": [
+    {
+      "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+      "revision": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+      "model_card": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX/blob/ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae/README.md",
+      "license": "apache-2.0",
+      "weight_bytes": 90555125,
+      "weights": [
+        {
+          "name": "moss_audio_tokenizer_decode_full.onnx",
+          "size": 681902,
+          "sha256": "0fbbafe3fd4afa2a019af5c5ced204af6e2d1db044fa40f021525d2aee95b4ac"
+        },
+        {
+          "name": "moss_audio_tokenizer_decode_shared.data",
+          "size": 44198912,
+          "sha256": "e69d52e0f4e84ca27850557ee54face46632d3a5a16c89bd246c7c408466dcad"
+        },
+        {
+          "name": "moss_audio_tokenizer_decode_step.onnx",
+          "size": 351400,
+          "sha256": "9527c86a29e1837edec1f74db57d5eeaadb3a715af3382703566460afed25855"
+        },
+        {
+          "name": "moss_audio_tokenizer_encode.data",
+          "size": 44507136,
+          "sha256": "aa751265b2bab2887eac224484546b194875aa7494b607115439b3dc6b228a2c"
+        },
+        {
+          "name": "moss_audio_tokenizer_encode.onnx",
+          "size": 815775,
+          "sha256": "eadea4a645abdcf98714c7aead122ee2ce7da6e080f9f80b977cd1ca8e19473a"
+        }
+      ],
+      "safetensors_parameters": null
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano",
+      "revision": "6aa02b01e445cc585582cf0ba480bc3ea6c8dd68",
+      "model_card": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano/blob/6aa02b01e445cc585582cf0ba480bc3ea6c8dd68/README.md",
+      "license": "apache-2.0",
+      "weight_bytes": 87922568,
+      "weights": [
+        {
+          "name": "model-00001-of-00001.safetensors",
+          "size": 87922568,
+          "sha256": "34d9880d805eecb21bde975202b1c256dbd0eb98c8680b9d3aeffd2bc6ac2f67"
+        }
+      ],
+      "safetensors_parameters": {
+        "F32": 21969664
+      }
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-v2",
+      "revision": "f6e20e543b33d2c252a7ef71bdf8aa71e5ff9169",
+      "model_card": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-v2/blob/f6e20e543b33d2c252a7ef71bdf8aa71e5ff9169/README.md",
+      "license": "apache-2.0",
+      "weight_bytes": 8495058856,
+      "weights": [
+        {
+          "name": "model-00001-of-00003.safetensors",
+          "size": 3978639168,
+          "sha256": "2d9f9182f17b143a23937feb87c63c08221bd28e685e4bc2fa55dcdce17fcde7"
+        },
+        {
+          "name": "model-00002-of-00003.safetensors",
+          "size": 3992738352,
+          "sha256": "d4e48106d0254fe3b00ea0707e88fc6aee076993825e108dd9cef847f9db236e"
+        },
+        {
+          "name": "model-00003-of-00003.safetensors",
+          "size": 523681336,
+          "sha256": "d0449fe1b0ef1f6045946867148d8166b9a91a58d0feca4a18b641494d0b22da"
+        }
+      ],
+      "safetensors_parameters": {
+        "F32": 2123701248
+      }
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer",
+      "revision": "3cd226ba2947efa357ef453bcad111b6eafba782",
+      "model_card": "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer/blob/3cd226ba2947efa357ef453bcad111b6eafba782/README.md",
+      "license": "apache-2.0",
+      "weight_bytes": 7098461728,
+      "weights": [
+        {
+          "name": "model-00001-of-00002.safetensors",
+          "size": 4998259168,
+          "sha256": "037f441ed30a0ab59f6049de83b824a1b3bd6feb7dbd46c3fbca41fc2f649f28"
+        },
+        {
+          "name": "model-00002-of-00002.safetensors",
+          "size": 2100202560,
+          "sha256": "a187d73d2cda1c2d0676586d9d03c09c0a5813450266af32029c871493fc9582"
+        }
+      ],
+      "safetensors_parameters": {
+        "F32": 1774566400
+      }
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
+      "revision": "d6c6076c164060c822fbc6ef9fce409cb5f99cc6",
+      "model_card": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5/blob/d6c6076c164060c822fbc6ef9fce409cb5f99cc6/README.md",
+      "license": "apache-2.0",
+      "weight_bytes": 9100859544,
+      "weights": [
+        {
+          "name": "model.safetensors",
+          "size": 9100859544,
+          "sha256": "608f1ff64bc6caa9be836060fc7c78a15c4658c4a07b8d73c78d6f70d1b39c23"
+        }
+      ],
+      "safetensors_parameters": {
+        "BF16": 4550403584
+      }
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-TTS-Nano-100M-ONNX",
+      "revision": "1a901c370ea95b087bb36ed0b6e227c51c9801ef",
+      "model_card": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M-ONNX/blob/1a901c370ea95b087bb36ed0b6e227c51c9801ef/README.md",
+      "license": "apache-2.0",
+      "weight_bytes": 671640614,
+      "weights": [
+        {
+          "name": "moss_tts_decode_step.onnx",
+          "size": 291483,
+          "sha256": "698cbc2fc1c2feca16e5895614ed52bbb32ded10f236c076f477b2e69abf32d8"
+        },
+        {
+          "name": "moss_tts_global_shared.data",
+          "size": 440813568,
+          "sha256": "bce8312c3df6a44545302cae229b61054fe0672e0b252ba59cba47adeed831dc"
+        },
+        {
+          "name": "moss_tts_local_cached_step.onnx",
+          "size": 53685,
+          "sha256": "aa9035fefc1c138a951a8bcfc0374fb03a25f1ece67f7f7f53bce349b84a1dd5"
+        },
+        {
+          "name": "moss_tts_local_decoder.onnx",
+          "size": 49231,
+          "sha256": "51aa754301b38550a5f9adda0ad93bd3dc95819afb511e6dcabf4a90b345a454"
+        },
+        {
+          "name": "moss_tts_local_fixed_sampled_frame.onnx",
+          "size": 471262,
+          "sha256": "40cdb00efc171c450cf91468e01429caa41b0252222cd308e978f58fe354afa8"
+        },
+        {
+          "name": "moss_tts_local_shared.data",
+          "size": 229678080,
+          "sha256": "bae7782032c0fb12490ab42afe009f87ae6c75a0f0596fc7b5c08e4d5ee93916"
+        },
+        {
+          "name": "moss_tts_prefill.onnx",
+          "size": 283305,
+          "sha256": "d56126dcd0574c2f15d98fc6b35eda68d0386b5bd9c5e38e28548d6f2ea8f3db"
+        }
+      ],
+      "safetensors_parameters": null
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-TTS-Nano-100M",
+      "revision": "06763950eac213fec40672af7aed85b025716a59",
+      "model_card": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M/blob/06763950eac213fec40672af7aed85b025716a59/README.md",
+      "license": "apache-2.0",
+      "weight_bytes": 234693095,
+      "weights": [
+        {
+          "name": "pytorch_model.bin",
+          "size": 234693095,
+          "sha256": "24003f2f11ac8a2cbf70514db2d8f1c02fb451aa6b3c0bffc9da09f31cd7caa5"
+        }
+      ],
+      "safetensors_parameters": null
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-TTS-v1.5",
+      "revision": "e67c3af90c539c7cd018ea9d11563b93126a5423",
+      "model_card": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/blob/e67c3af90c539c7cd018ea9d11563b93126a5423/README.md",
+      "license": "apache-2.0",
+      "weight_bytes": 16979739072,
+      "weights": [
+        {
+          "name": "model-00001-of-00004.safetensors",
+          "size": 4932667368,
+          "sha256": "749b82d07cebea77dd15af365e2efeb1dc0dd54537f7010795fdf42f520743a9"
+        },
+        {
+          "name": "model-00002-of-00004.safetensors",
+          "size": 4915961640,
+          "sha256": "4d891c8adb8bf9c135e8a44cd9f003f1dbf8b09278ced48d5af1fe7d989efb39"
+        },
+        {
+          "name": "model-00003-of-00004.safetensors",
+          "size": 4983069760,
+          "sha256": "111013e05174e67748443eafdd4d64c051292d0e5fce2cac23a16988b661eea1"
+        },
+        {
+          "name": "model-00004-of-00004.safetensors",
+          "size": 2148040304,
+          "sha256": "951ee88cf85996ee5c39441ace6e50f52894adad5da42ad2314b9a9db7f940b8"
+        }
+      ],
+      "safetensors_parameters": {
+        "BF16": 8489841664
+      }
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-TTSD-v1.0",
+      "revision": "0afd55a6da1d3c8207da93ca2769298d5b202ddc",
+      "model_card": "https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v1.0/blob/0afd55a6da1d3c8207da93ca2769298d5b202ddc/README.md",
+      "license": "apache-2.0",
+      "weight_bytes": 16711038416,
+      "weights": [
+        {
+          "name": "model-00001-of-00004.safetensors",
+          "size": 4932667368,
+          "sha256": "ad8bb115b6c87c902c76e7a4ef90a6eee98041a87f741fcd163fbe81d855d87a"
+        },
+        {
+          "name": "model-00002-of-00004.safetensors",
+          "size": 4915961640,
+          "sha256": "7cb9641e2f25651a43bc7f681337d79ab57ca50d63355660787712fcee393c40"
+        },
+        {
+          "name": "model-00003-of-00004.safetensors",
+          "size": 4983069760,
+          "sha256": "646b345809967a41308d95afcf5af233ae94de7997befac287017af602c59687"
+        },
+        {
+          "name": "model-00004-of-00004.safetensors",
+          "size": 1879339648,
+          "sha256": "ab0a0ed173b7a86a8cb16b82ca981ad0f1866c2c2d0ecb47c97e72b68ccbaba6"
+        }
+      ],
+      "safetensors_parameters": {
+        "BF16": 8355492864
+      }
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-VoiceGenerator",
+      "revision": "702ec467e43d4eb8c1ab48acc1de2f4c6455305c",
+      "model_card": "https://huggingface.co/OpenMOSS-Team/MOSS-VoiceGenerator/blob/702ec467e43d4eb8c1ab48acc1de2f4c6455305c/README.md",
+      "license": "apache-2.0",
+      "weight_bytes": 4228278872,
+      "weights": [
+        {
+          "name": "model.safetensors",
+          "size": 4228278872,
+          "sha256": "dbe345257ff9f6cc84195bed830a268b39d5e0b728ff3ba90e715150a49b16d4"
+        }
+      ],
+      "safetensors_parameters": {
+        "BF16": 2114118656
+      }
+    }
+  ]
+}

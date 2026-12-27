@@ -1,0 +1,82 @@
+{
+  "schema_version": "0.1",
+  "artifact_kind": "fixture",
+  "status": "draft",
+  "episode_id": "FIXTURE_EP001",
+  "script_revision": "fixture-001",
+  "script_sha256": "3f0434a932cdd3c7713c17587ac62fe15c69602d0679e1fd53f3358a1c990a51",
+  "render_revision": "mock-001",
+  "approval_ref": null,
+  "sample_rate_hz": 48000,
+  "channels": 1,
+  "lexicon_revision": "draft-0.1",
+  "total_samples": 321600,
+  "turns": [
+    {
+      "turn_id": "U001",
+      "speaker": "shiori",
+      "display_text": "等等，这里的两个近似好像并不等价。",
+      "spoken_text": "等等，这里的两个近似好像并不等价。",
+      "start_sample": 0,
+      "end_sample": 144000,
+      "duration_samples": 144000,
+      "pause_after_samples": 24000,
+      "audio_path": null,
+      "audio_sha256": null,
+      "reference_revision": null,
+      "model_revision": null,
+      "run_id": "fixture-1",
+      "qc_status": "fixture",
+      "alignment_level": "turn",
+      "alignment_path": null,
+      "events": [
+        {
+          "event_id": "V001",
+          "kind": "thoughtful_expression",
+          "sample": null,
+          "status": "unresolved"
+        }
+      ],
+      "controls": [
+        {
+          "control": "tone",
+          "status": "unsupported",
+          "detail": "Mock fixture; no voice generation."
+        }
+      ]
+    },
+    {
+      "turn_id": "U002",
+      "speaker": "akari",
+      "display_text": "嗯。我们先区分两个问题。",
+      "spoken_text": "嗯。我们先区分两个问题。",
+      "start_sample": 168000,
+      "end_sample": 288000,
+      "duration_samples": 120000,
+      "pause_after_samples": 33600,
+      "audio_path": null,
+      "audio_sha256": null,
+      "reference_revision": null,
+      "model_revision": null,
+      "run_id": "fixture-2",
+      "qc_status": "fixture",
+      "alignment_level": "turn",
+      "alignment_path": null,
+      "events": [
+        {
+          "event_id": "V001",
+          "kind": "slight_nod",
+          "sample": null,
+          "status": "unresolved"
+        }
+      ],
+      "controls": [
+        {
+          "control": "tone",
+          "status": "unsupported",
+          "detail": "Mock fixture; no voice generation."
+        }
+      ]
+    }
+  ]
+}

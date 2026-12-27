@@ -1,0 +1,95 @@
+{
+  "request": "R002",
+  "status": "pending",
+  "scope": "sandbox only",
+  "model": "OpenMOSS-Team/MOSS-VoiceGenerator",
+  "model_revision": "702ec467e43d4eb8c1ab48acc1de2f4c6455305c",
+  "codec": "OpenMOSS-Team/MOSS-Audio-Tokenizer",
+  "codec_revision": "3cd226ba2947efa357ef453bcad111b6eafba782",
+  "files_sha256": "0b68039581f5901286ba018ad844b4065f65334d04ecb7d43d661badcc69cb38",
+  "weight_bytes": 11326740600,
+  "extra_download_cap_bytes": 13958643712,
+  "storage_cap_bytes": 25769803776,
+  "cpu_only": true,
+  "gpu_hours": 0,
+  "paid_budget": 0,
+  "upload": false,
+  "training": false,
+  "total_wall_limit_seconds": 600,
+  "stop_on_error": true,
+  "params": {
+    "dtype": "float32",
+    "batch_size": 1,
+    "max_new_tokens": 256,
+    "text_temperature": 1.5,
+    "text_top_p": 1.0,
+    "text_top_k": 50,
+    "audio_temperature": 1.5,
+    "audio_top_p": 0.6,
+    "audio_top_k": 50,
+    "audio_repetition_penalty": 1.1,
+    "reference": null
+  },
+  "requests": [
+    {
+      "speaker": "shiori",
+      "card_sha256": "74faf94c90b73dcf5ed4681c9349106e3ef4727cb5bf523c719000bdca63f5bc",
+      "instruction_id": "S-A",
+      "instruction_sha256": "779bbd1625885f89f06fe5ef302845e6eeb569edf4b2d04947441295df741653",
+      "text_id": "A01",
+      "text_sha256": "c1a69c0cf553df5a8e4652d02c26720188b5444258abc193d593539318912b0c",
+      "seed": 317,
+      "status": "planned"
+    },
+    {
+      "speaker": "shiori",
+      "card_sha256": "74faf94c90b73dcf5ed4681c9349106e3ef4727cb5bf523c719000bdca63f5bc",
+      "instruction_id": "S-A",
+      "instruction_sha256": "779bbd1625885f89f06fe5ef302845e6eeb569edf4b2d04947441295df741653",
+      "text_id": "A01",
+      "text_sha256": "c1a69c0cf553df5a8e4652d02c26720188b5444258abc193d593539318912b0c",
+      "seed": 941,
+      "status": "planned"
+    },
+    {
+      "speaker": "shiori",
+      "card_sha256": "74faf94c90b73dcf5ed4681c9349106e3ef4727cb5bf523c719000bdca63f5bc",
+      "instruction_id": "S-A",
+      "instruction_sha256": "779bbd1625885f89f06fe5ef302845e6eeb569edf4b2d04947441295df741653",
+      "text_id": "A01",
+      "text_sha256": "c1a69c0cf553df5a8e4652d02c26720188b5444258abc193d593539318912b0c",
+      "seed": 2027,
+      "status": "planned"
+    },
+    {
+      "speaker": "akari",
+      "card_sha256": "b04505278d1811ded3101624d9cdeeb57402480c9a9a0a8e9074ce276cd018c4",
+      "instruction_id": "A-A",
+      "instruction_sha256": "1c926b6a6e2c01932a7eb4aa4599f6b16074d69b95246b9419fb40d25e719e6f",
+      "text_id": "A01",
+      "text_sha256": "c1a69c0cf553df5a8e4652d02c26720188b5444258abc193d593539318912b0c",
+      "seed": 317,
+      "status": "planned"
+    },
+    {
+      "speaker": "akari",
+      "card_sha256": "b04505278d1811ded3101624d9cdeeb57402480c9a9a0a8e9074ce276cd018c4",
+      "instruction_id": "A-A",
+      "instruction_sha256": "1c926b6a6e2c01932a7eb4aa4599f6b16074d69b95246b9419fb40d25e719e6f",
+      "text_id": "A01",
+      "text_sha256": "c1a69c0cf553df5a8e4652d02c26720188b5444258abc193d593539318912b0c",
+      "seed": 941,
+      "status": "planned"
+    },
+    {
+      "speaker": "akari",
+      "card_sha256": "b04505278d1811ded3101624d9cdeeb57402480c9a9a0a8e9074ce276cd018c4",
+      "instruction_id": "A-A",
+      "instruction_sha256": "1c926b6a6e2c01932a7eb4aa4599f6b16074d69b95246b9419fb40d25e719e6f",
+      "text_id": "A01",
+      "text_sha256": "c1a69c0cf553df5a8e4652d02c26720188b5444258abc193d593539318912b0c",
+      "seed": 2027,
+      "status": "planned"
+    }
+  ]
+}

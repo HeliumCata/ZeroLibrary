@@ -1,0 +1,63 @@
+{
+  "schema_version": "0.1",
+  "episode_id": "FIXTURE_EP001",
+  "script_revision": "fixture-001",
+  "approval": {
+    "status": "fixture",
+    "reference": null
+  },
+  "turns": [
+    {
+      "turn_id": "U001",
+      "speaker": "shiori",
+      "display_text": "等等，这里的两个近似好像并不等价。",
+      "language": "zh",
+      "performance": {
+        "intent": "identify_assumption",
+        "tone": "thoughtful_questioning",
+        "intensity": 0.35,
+        "pace": "normal",
+        "emphasis": [
+          {
+            "start": 6,
+            "end": 10
+          }
+        ]
+      },
+      "visual_events": [
+        {
+          "event_id": "V001",
+          "kind": "thoughtful_expression",
+          "anchor": {
+            "kind": "turn_start"
+          }
+        }
+      ],
+      "audio_events": [],
+      "pause_after_ms": 500
+    },
+    {
+      "turn_id": "U002",
+      "speaker": "akari",
+      "display_text": "嗯。我们先区分两个问题。",
+      "language": "zh",
+      "performance": {
+        "intent": "gentle_confirmation",
+        "tone": "calm_explanation",
+        "intensity": 0.2,
+        "pace": "slightly_slow"
+      },
+      "visual_events": [
+        {
+          "event_id": "V001",
+          "kind": "slight_nod",
+          "anchor": {
+            "kind": "turn_start"
+          }
+        }
+      ],
+      "audio_events": [],
+      "pause_after_ms": 700
+    }
+  ]
+}
